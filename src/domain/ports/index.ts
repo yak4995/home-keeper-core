@@ -36,6 +36,8 @@ export * from './estimation-projects/dto/estimation.dto';
 export * from './estimation-projects/estimation-input.port';
 export * from './estimation-projects/estimation-output.port';
 
+export * from './household/dto/household-invitation.dto';
+export * from './household/dto/household.dto';
 export * from './household/household-input.port';
 export * from './household/household-output.port';
 

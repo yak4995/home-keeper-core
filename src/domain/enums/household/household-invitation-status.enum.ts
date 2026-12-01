@@ -1,5 +1,5 @@
 export enum HouseholdInvitationStatusEnum {
-  PENDING = 0,
-  REJECTED = 1,
-  ACCEPTED = 2,
+  PENDING = 'PENDING',
+  REJECTED = 'REJECTED',
+  ACCEPTED = 'ACCEPTED',
 }

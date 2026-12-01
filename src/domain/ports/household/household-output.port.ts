@@ -6,6 +6,7 @@ export interface HouseholdOutputPort
     // from household member
     getSentInvitations: [IHouseholdInvitation[], object];
     createInvitation: [IHouseholdInvitation, object];
+    updateInvitation: [IHouseholdInvitation, object];
     deleteInvitation: [IHouseholdInvitation, object];
 
     getUserHouseholds: [IHousehold[], object];

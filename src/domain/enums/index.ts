@@ -1,6 +1,7 @@
 export * from './accounts/bank.enum';
 
 export * from './household/household-invitation-status.enum';
+export * from './household/household-role.enum';
 
 export * from './users/user-role.enum';
 
