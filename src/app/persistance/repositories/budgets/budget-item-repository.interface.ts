@@ -12,7 +12,7 @@ export interface IBudgetItemRepository extends IRepository<IBudgetItem> {
   geAllChildren(payload: IIdentificationDto, opts: Record<string, unknown>): Promise<ListResponse<IBudgetItem>>;
   getDepth(id: ID, opts: Record<string, unknown>): Promise<number>;
   getRatioByAggregate(
-    payload: Pick<IBudgetAnalyticDto, 'budgetItemId'>,
+    payload: Pick<IBudgetAnalyticDto, 'budgetItemIds'>,
     opts: Record<string, unknown>,
   ): Promise<{ [key: string]: number }>;
   getChangeByAggregate(

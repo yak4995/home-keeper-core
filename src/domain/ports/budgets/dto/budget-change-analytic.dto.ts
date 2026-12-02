@@ -1,14 +1,18 @@
 import { ID, BudgetAnalyticType } from '../../..';
 
 export interface IBudgetChangeAnalyticDto {
-  // check that all budgets in sequence have the same currency
-  ownerId: ID;
-  // plan, difference
+  // Selected households whose budget plans are combined.
+  ownerIds: ID[];
+  // Plan or difference across the selected households.
   type: BudgetAnalyticType;
-  // for every budget in sequence all their budgetItems with this categoryId and all their children
+  // Include budget items with this category and their descendants.
   categoryId: ID;
   accountIds: ID[];
+  // Currency used for both planned and actual amounts in the result.
+  currencyId: ID;
+  // Shared IANA zone used to group plans and transactions by calendar month.
+  timeZone: string;
   from: Date;
   to: Date;
-  // granularity is static and equal 1 month
+  // Granularity is fixed at one month.
 }

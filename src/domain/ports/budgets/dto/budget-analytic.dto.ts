@@ -1,10 +1,11 @@
-import { BudgetAnalyticType } from '../../..';
-import { ID } from '../../..';
+import { BudgetAnalyticType, ID } from '../../..';
 
 export interface IBudgetAnalyticDto {
-  // plan, difference
+  // Plan or difference across the selected budget items.
   type: BudgetAnalyticType;
-  // owner can be taken from here
-  budgetItemId: ID;
+  // Items can belong to different households, but must cover the same budget period.
+  budgetItemIds: ID[];
   accountIds: ID[];
+  // Currency used for both planned and actual amounts in the result.
+  currencyId: ID;
 }
