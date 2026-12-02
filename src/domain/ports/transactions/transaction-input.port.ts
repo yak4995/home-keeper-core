@@ -1,4 +1,4 @@
-import { IIdentificationDto, IProjectionDto, ITransactionDto, InputPort } from '..';
+import { IBatchUpdateTransactionsDto, IIdentificationDto, IProjectionDto, ITransactionDto, InputPort } from '..';
 import { FilterCriteria, ID, ITransaction } from '../..';
 import { IListDto } from '../list.dto';
 
@@ -13,13 +13,7 @@ export interface TransactionInputPort
     deleteTransaction: [IIdentificationDto, object];
 
     batchCreateTransactions: [{ data: ITransactionDto[] }, object];
-    batchUpdateTransactions: [
-      { data: Omit<IIdentificationDto & ITransactionDto, 'transactionCategoryId'>[] } & Pick<
-        ITransactionDto,
-        'transactionCategoryId'
-      >,
-      object,
-    ];
+    batchUpdateTransactions: [IBatchUpdateTransactionsDto, object];
     batchDeleteTransactions: [FilterCriteria<ITransaction>, object];
 
     syncRate: [
