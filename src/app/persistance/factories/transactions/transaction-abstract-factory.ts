@@ -10,10 +10,6 @@ export abstract class TransactionAbstractFactory extends EntityAbstractFactory<I
 
   abstract createEntityRepo(): IRepository<ITransaction>;
 
-  public createEntityInstance(fields: Partial<ITransaction>): Promise<ITransaction> {
-    return Promise.resolve(this.entityCreator.getInstance(fields));
-  }
-
   public static setInstance(instance: TransactionAbstractFactory): void {
     this.instance = instance;
   }

@@ -6,6 +6,7 @@ export interface ITransactionDto {
   currencyId: ID;
   accountId: ID;
   transactionCategoryId: ID;
-  // counterparty?: ID
+  // Manual assignment does not apply the counterparty category.
+  counterPartyId?: ID | null;
   description?: string;
 }

@@ -6,7 +6,8 @@ export interface ITransactionAnalyticDto {
   accountIds: ID[];
   currencyId: ID;
   transactionCategoryId: ID;
+  counterPartyId?: ID;
+
   // Internal budget breakdowns can request transactions assigned directly to a category.
   includeDescendants?: boolean;
-  // counterpartyId?: ID;
 }

@@ -16,6 +16,8 @@ export * from './accounts/account-abstract-factory';
 
 export * from './transaction-categories/transaction-category-abstract-factory';
 
+export * from './counter-parties/counter-party-abstract-factory';
+
 export * from './transactions/transaction-abstract-factory';
 
 export * from './budgets/budget-abstract-factory';

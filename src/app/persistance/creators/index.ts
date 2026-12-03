@@ -16,6 +16,8 @@ export * from './accounts/account-creator.interface';
 
 export * from './transaction-categories/transaction-category-creator.interface';
 
+export * from './counter-parties/counter-party-creator.interface';
+
 export * from './transactions/transaction-creator.interface';
 
 export * from './budgets/budget-creator.interface';

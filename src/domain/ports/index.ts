@@ -26,6 +26,11 @@ export * from './budgets/budget-output.port';
 export * from './budgets/budget-analytic-input.port';
 export * from './budgets/budget-analytic-output.port';
 
+export * from './counter-parties/dto/counter-party.dto';
+export * from './counter-parties/dto/counter-party-match.dto';
+export * from './counter-parties/counter-party-input.port';
+export * from './counter-parties/counter-party-output.port';
+
 export * from './debts/dto/debt.dto';
 export * from './debts/dto/debt-payment.dto';
 export * from './debts/debt-input.port';
@@ -92,6 +97,7 @@ export * from './transactions/dto/transaction-analytic.dto';
 export * from './transactions/dto/transaction-change-analytic.dto';
 export * from './transactions/dto/transaction.dto';
 export * from './transactions/dto/batch-update-transactions.dto';
+export * from './transactions/dto/batch-create-transactions.dto';
 export * from './transactions/transaction-analytic-input.port';
 export * from './transactions/transaction-analytic-output.port';
 export * from './transactions/transaction-input.port';

@@ -1,4 +1,4 @@
-import { IPersistantEntity, IAccount, ICurrency, ITransactionCategory } from '..';
+import { IPersistantEntity, IAccount, ICurrency, ITransactionCategory, ICounterParty } from '..';
 
 export interface ITransaction extends IPersistantEntity {
   date: Date;
@@ -6,6 +6,6 @@ export interface ITransaction extends IPersistantEntity {
   currency: ICurrency;
   account: IAccount;
   transactionCategory: ITransactionCategory;
-  // counterparty?: ICounterParty;
+  counterParty?: ICounterParty | null;
   description?: string;
 }
