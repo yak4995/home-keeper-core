@@ -1,4 +1,4 @@
-import { IAnalyticComparisonDto, OutputPort } from '..';
+import { IAnalyticComparisonDto, ITransactionCounterPartyChangeSeriesDto, OutputPort } from '..';
 
 export interface TransactionAnalyticOutputPort
   extends OutputPort<{
@@ -11,4 +11,7 @@ export interface TransactionAnalyticOutputPort
     getTransactionsSumRatio: [IAnalyticComparisonDto, object];
     getTransactionsCountRatio: [IAnalyticComparisonDto, object];
     getTransactionsChange: [IAnalyticComparisonDto, object];
+    getTransactionsSumRatioByCounterParty: [IAnalyticComparisonDto, object];
+    getTransactionsCountRatioByCounterParty: [IAnalyticComparisonDto, object];
+    getTransactionsChangeByCounterParty: [ITransactionCounterPartyChangeSeriesDto[], object];
   }> {}

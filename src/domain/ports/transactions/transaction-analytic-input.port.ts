@@ -1,4 +1,10 @@
-import { ITransactionAnalyticDto, ITransactionChangeAnalyticDto, InputPort } from '..';
+import {
+  ITransactionAnalyticDto,
+  ITransactionChangeAnalyticDto,
+  ITransactionCounterPartyAnalyticDto,
+  ITransactionCounterPartyChangeAnalyticDto,
+  InputPort,
+} from '..';
 
 export interface TransactionAnalyticInputPort
   extends InputPort<{
@@ -11,4 +17,7 @@ export interface TransactionAnalyticInputPort
     getTransactionsSumRatio: [ITransactionAnalyticDto, object];
     getTransactionsCountRatio: [ITransactionAnalyticDto, object];
     getTransactionsChange: [ITransactionChangeAnalyticDto, object];
+    getTransactionsSumRatioByCounterParty: [ITransactionCounterPartyAnalyticDto, object];
+    getTransactionsCountRatioByCounterParty: [ITransactionCounterPartyAnalyticDto, object];
+    getTransactionsChangeByCounterParty: [ITransactionCounterPartyChangeAnalyticDto, object];
   }> {}

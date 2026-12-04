@@ -49,6 +49,7 @@ export * from './household/household-output.port';
 export * from './notifications/notifications-input.port';
 export * from './notifications/notifications-output.port';
 
+export * from './reports/dto/counter-party-report-definition.dto';
 export * from './reports/dto/report-definition.dto';
 export * from './reports/dto/transactions-report-definition.dto';
 export * from './reports/dto/budget-report-definition.dto';
@@ -93,6 +94,9 @@ export * from './transaction-categories/dto/transaction-category.dto';
 export * from './transaction-categories/transaction-category-input.port';
 export * from './transaction-categories/transaction-category-output.port';
 
+export * from './transactions/dto/transaction-counter-party-analytic.dto';
+export * from './transactions/dto/transaction-counter-party-change-analytic.dto';
+export * from './transactions/dto/transaction-counter-party-change-series.dto';
 export * from './transactions/dto/transaction-analytic.dto';
 export * from './transactions/dto/transaction-change-analytic.dto';
 export * from './transactions/dto/transaction.dto';

@@ -44,6 +44,7 @@ export * from './stocks/stock-transaction-repository.interface';
 export * from './supplies/supply-list-repository.interface';
 export * from './supplies/supply-list-item-repository.interface';
 
+export * from './reports/counter-party-report-definition-repository.interface';
 export * from './reports/transactions-report-definition-repository.interface';
 export * from './reports/budgets-report-definition-repository.interface';
 export * from './reports/taxes-report-definition-repository.interface';

@@ -44,6 +44,7 @@ export * from './stocks/stock-transaction-creator.interface';
 export * from './supplies/supply-list-creator.interface';
 export * from './supplies/supply-list-item-creator.interface';
 
+export * from './reports/counter-party-report-definition-creator.interface';
 export * from './reports/transactions-report-definition-creator.interface';
 export * from './reports/budgets-report-definition-creator.interface';
 export * from './reports/taxes-report-definition-creator.interface';

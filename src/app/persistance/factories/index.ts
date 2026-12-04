@@ -44,6 +44,7 @@ export * from './stocks/stock-transaction-abstract-factory';
 export * from './supplies/supply-list-abstract-factory';
 export * from './supplies/supply-list-item-abstract-factory';
 
+export * from './reports/counter-party-report-definition-abstract-factory';
 export * from './reports/transactions-report-definition-abstract-factory';
 export * from './reports/budgets-report-definition-abstract-factory';
 export * from './reports/taxes-report-definition-abstract-factory';
