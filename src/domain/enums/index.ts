@@ -8,5 +8,6 @@ export * from './users/user-role.enum';
 export * from './taxes/tax-type.enum';
 
 export * from './reports/period.enum';
+export * from './reports/report-type.enum';
 export * from './reports/analytic-metric.enum';
 export * from './reports/budget-analytic-type.enum';

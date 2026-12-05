@@ -51,6 +51,7 @@ export * from './notifications/notifications-output.port';
 
 export * from './reports/dto/counter-party-report-definition.dto';
 export * from './reports/dto/report-definition.dto';
+export * from './reports/dto/report-definition.type';
 export * from './reports/dto/transactions-report-definition.dto';
 export * from './reports/dto/budget-report-definition.dto';
 export * from './reports/dto/taxes-report-definition.dto';

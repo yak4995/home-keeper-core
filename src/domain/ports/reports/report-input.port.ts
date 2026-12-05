@@ -1,10 +1,13 @@
-import { IReportDefinitionDto, InputPort } from '..';
+import { ReportDefinitionDto, InputPort } from '..';
 import { ID } from '../..';
 
 export interface ReportInputPort
   extends InputPort<{
-    subscribe: [{ userId: ID } & IReportDefinitionDto, object];
-    unsubscribe: [{ userId: ID } & IReportDefinitionDto, object];
+    subscribe: [ReportDefinitionDto, object];
+    unsubscribe: [{ userId: ID; id: ID }, object];
     getSubscriptions: [{ userId: ID }, object];
-    generateReport: [{ userId: ID } & IReportDefinitionDto, object];
+    // Build and immediately email the report to userId's email without saving a subscription.
+    // Apply the same access checks, period rules, currency and no-data handling as scheduled reports.
+    // Do not wait for the next scheduled run or change any existing subscription.
+    sendReport: [ReportDefinitionDto, object];
   }> {}

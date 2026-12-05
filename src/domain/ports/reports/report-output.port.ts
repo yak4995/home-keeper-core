@@ -1,10 +1,10 @@
 import { OutputPort } from '..';
-import { IReportDefinition } from '../..';
+import { ReportDefinition } from '../..';
 
 export interface ReportOutputPort
   extends OutputPort<{
-    subscribe: [IReportDefinition[], object];
-    unsubscribe: [IReportDefinition[], object];
-    getSubscriptions: [IReportDefinition[], object];
-    generateReport: [object, object];
+    subscribe: [ReportDefinition, object];
+    unsubscribe: [{ id: ReportDefinition['id'] }, object];
+    getSubscriptions: [ReportDefinition[], object];
+    sendReport: [{ result: boolean }, object];
   }> {}
