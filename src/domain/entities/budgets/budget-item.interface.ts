@@ -1,8 +1,8 @@
-import { IPersistantEntity, IBudget, ITransactionCategory } from '..';
+import { IPersistantEntity, IBudget, IBudgetCategory } from '..';
 
 export interface IBudgetItem extends IPersistantEntity {
   budget: IBudget;
   parent?: IBudgetItem;
-  category: ITransactionCategory;
+  category: IBudgetCategory;
   dedicatedSum: number;
 }

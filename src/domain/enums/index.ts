@@ -1,5 +1,8 @@
 export * from './accounts/bank.enum';
 
+export * from './transactions/transaction-type.enum';
+export * from './transactions/transaction-direction.enum';
+
 export * from './household/household-invitation-status.enum';
 export * from './household/household-role.enum';
 

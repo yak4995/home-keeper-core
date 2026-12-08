@@ -4,6 +4,7 @@ import {
   IIdentificationDto,
   IProjectionDto,
   ITransactionDto,
+  ITransferDto,
   InputPort,
 } from '..';
 import { FilterCriteria, ID, ITransaction } from '../..';
@@ -18,6 +19,10 @@ export interface TransactionInputPort
     createTransaction: [ITransactionDto, object];
     updateTransaction: [IIdentificationDto & ITransactionDto, object];
     deleteTransaction: [IIdentificationDto, object];
+
+    createTransfer: [ITransferDto, object];
+    updateTransfer: [ITransferDto, object];
+    deleteTransfer: [{ transferId: ID }, object];
 
     batchCreateTransactions: [IBatchCreateTransactionsDto, object];
     batchUpdateTransactions: [IBatchUpdateTransactionsDto, object];

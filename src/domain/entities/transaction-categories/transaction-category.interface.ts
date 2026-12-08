@@ -1,8 +1,15 @@
 import { IPersistantEntity, IHousehold } from '..';
+import { TransactionType } from '../../enums';
 
 export interface ITransactionCategory extends IPersistantEntity {
   name: string;
-  isOutcome: boolean; // example of denormaliztion, we could calculte this value from is category is child of "outcome" category or no, but it requires a lot of processing, so we just store this field for every category
+  // Denormalized from the root category; descendants must have the same type.
+  type: TransactionType;
   parent?: ITransactionCategory;
   owner?: IHousehold;
+}
+
+/** Only income and expense categories may be assigned to budget items. */
+export interface IBudgetCategory extends ITransactionCategory {
+  type: TransactionType.INCOME | TransactionType.OUTCOME;
 }

@@ -11,6 +11,11 @@ export interface TransactionOutputPort
     updateTransaction: [ITransaction, object];
     deleteTransaction: [ITransaction, object];
 
+    // Both transaction legs of the transfer.
+    createTransfer: [ListResponse<ITransaction>, object];
+    updateTransfer: [ListResponse<ITransaction>, object];
+    deleteTransfer: [ListResponse<ITransaction>, object];
+
     batchCreateTransactions: [ListResponse<ITransaction>, object];
     batchUpdateTransactions: [ListResponse<ITransaction>, object];
     batchDeleteTransactions: [ListResponse<ITransaction>, object];

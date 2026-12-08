@@ -101,6 +101,7 @@ export * from './transactions/dto/transaction-counter-party-change-series.dto';
 export * from './transactions/dto/transaction-analytic.dto';
 export * from './transactions/dto/transaction-change-analytic.dto';
 export * from './transactions/dto/transaction.dto';
+export * from './transactions/dto/transfer.dto';
 export * from './transactions/dto/batch-update-transactions.dto';
 export * from './transactions/dto/batch-create-transactions.dto';
 export * from './transactions/transaction-analytic-input.port';
