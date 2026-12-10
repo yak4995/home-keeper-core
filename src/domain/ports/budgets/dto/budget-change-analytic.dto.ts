@@ -3,6 +3,8 @@ import { ID, BudgetAnalyticType } from '../../..';
 export interface IBudgetChangeAnalyticDto {
   // Selected households whose budget plans are combined.
   ownerIds: ID[];
+  // Restrict plans to these budgets; omitted selections include every matching budget.
+  budgetIds?: ID[];
   // Plan or difference across the selected households.
   type: BudgetAnalyticType;
   // Include budget items with this category and their descendants.
