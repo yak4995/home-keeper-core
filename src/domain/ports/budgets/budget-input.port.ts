@@ -1,12 +1,15 @@
 import { IBudgetDto, IBudgetItemDto, IIdentificationDto, IListDto, InputPort, IProjectionDto } from '..';
 import { IBudget, IBudgetItem, ID } from '../..';
 
+import { ICloneBudgetDto } from './dto/clone-budget.dto';
+
 export interface BudgetInputPort
   extends InputPort<{
     getBudgets: [{ ownerId: string; from: Date; to: Date } & IProjectionDto<IBudget>, object];
     getBudgetDetails: [IIdentificationDto & IProjectionDto<IBudget>, object];
 
     createBudget: [IBudgetDto, object];
+    cloneBudget: [IIdentificationDto & ICloneBudgetDto, object];
     updateBudget: [IIdentificationDto & IBudgetDto, object];
     deleteBudget: [IIdentificationDto, object];
 

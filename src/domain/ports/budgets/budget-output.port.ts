@@ -7,6 +7,7 @@ export interface BudgetOutputPort
     getBudgetDetails: [IBudget, object];
 
     createBudget: [IBudget, object];
+    cloneBudget: [IBudget, object];
     updateBudget: [IBudget, object];
     deleteBudget: [IBudget, object];
 

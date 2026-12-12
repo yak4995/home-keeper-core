@@ -10,6 +10,7 @@ export * from './users/user.interface';
 export * from './notifications/notification.interface';
 
 export * from './household/household.interface';
+export * from './household/household-config.interface';
 export * from './household/household-invitation.interface';
 
 export * from './accounts/account.interface';

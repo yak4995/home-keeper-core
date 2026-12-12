@@ -18,6 +18,7 @@ export * from './amortization-projects/amortization-input.port';
 export * from './amortization-projects/amortization-output.port';
 
 export * from './budgets/dto/budget.dto';
+export * from './budgets/dto/clone-budget.dto';
 export * from './budgets/dto/budget.item.dto';
 export * from './budgets/dto/budget-analytic.dto';
 export * from './budgets/dto/budget-change-analytic.dto';
